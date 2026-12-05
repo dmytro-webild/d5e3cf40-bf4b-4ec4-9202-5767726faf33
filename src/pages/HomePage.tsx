@@ -4,7 +4,6 @@ import AboutParticleShape from "@/components/sections/about/AboutParticleShape";
 import PricingGlassTiers from "@/components/sections/pricing/PricingGlassTiers";
 import AboutLitStatement from "@/components/sections/about/AboutLitStatement";
 import ProcessFillSteps from "@/components/sections/features/ProcessFillSteps";
-import TestimonialPaperCarousel from "@/components/sections/testimonial/TestimonialPaperCarousel";
 import FaqPaperAccordion from "@/components/sections/faq/FaqPaperAccordion";
 import ContactInlineField from "@/components/sections/contact/ContactInlineField";
 import ParticleDriftStage from "@/components/kit/ParticleDriftStage";
@@ -187,43 +186,6 @@ export default function HomePage() {
             {
               title: "Launch site",
               description: "Once approved, we publish your modern custom website and provide continuous support."
-            }
-          ]}
-        />
-      </div>
-
-      <div id="testimonial" data-webild-section="TestimonialPaperCarousel" data-webild-section-id="TestimonialPaperCarousel-1" data-section="testimonial">
-        <TestimonialPaperCarousel
-          tag="Client Feedback"
-          title="What local business owners say"
-          items={[
-            {
-              quote: "[Client Feedback Placeholder] Seeing our custom mobile layout on a live link before paying anything made the decision effortless.",
-              name: "Chloe Hayes",
-              role: "Local Bakery Owner",
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-female-outdoors-working-computer_23-2148348916.jpg",
-              imageAlt: "High angle female outdoors working on computer"
-            },
-            {
-              quote: "[Client Feedback Placeholder] The tap-to-call buttons and fast loading time immediately brought in more direct phone calls.",
-              name: "Owen Bennett",
-              role: "HVAC Contractor",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-handsome-businessman-using-laptop-his-workplace_23-2148164250.jpg",
-              imageAlt: "Portrait of handsome businessman using laptop at his workplace"
-            },
-            {
-              quote: "[Client Feedback Placeholder] Having our actual services in the live 3D preview showed us exactly how the site would perform.",
-              name: "Katie Hughes",
-              role: "Fitness Studio Owner",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-posing_1303-3784.jpg",
-              imageAlt: "Woman posing"
-            },
-            {
-              quote: "[Client Feedback Placeholder] Our old website was impossible to read on phones. Seeing the fast mobile preview was game-changing.",
-              name: "Connor Sullivan",
-              role: "Auto Shop Owner",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-young-man-using-digital-tablet_23-2148164530.jpg",
-              imageAlt: "Portrait of a young man using digital tablet"
             }
           ]}
         />
